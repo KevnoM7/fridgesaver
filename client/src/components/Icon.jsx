@@ -1,0 +1,38 @@
+const paths = {
+  leaf: 'M20 4c-9 0-15 3-15 10a5 5 0 0 0 5 5c7 0 10-6 10-15ZM4 20l10-10',
+  fridge: 'M6 3h12a1 1 0 0 1 1 1v16H5V4a1 1 0 0 1 1-1ZM5 9h14M8 6v1M8 12v3M7 20v1m10-1v1',
+  spark: 'M12 2l1.9 6.1L20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.9L12 2Zm7 13 1 2 2 1-2 1-1 2-1-2-2-1 2-1 1-2Z',
+  plus: 'M12 5v14M5 12h14',
+  minus: 'M5 12h14',
+  clock: 'M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Zm0-15v5l3 2',
+  check: 'm5 12 4 4L19 6',
+  search: 'M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13Zm5-2 4 4',
+  logout: 'M10 4H5v16h5m4-12 4 4-4 4m4-4H9',
+  arrow: 'M4 12h15m-6-6 6 6-6 6',
+  trash: 'M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 10v6m4-6v6',
+  edit: 'm4 16 12-12 4 4L8 20H4v-4Zm10-10 4 4',
+  chef: 'M6 14a4 4 0 1 1 2-7 4 4 0 0 1 8 0 4 4 0 1 1 2 7v6H6v-6Zm0 3h12',
+  sun: 'M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10ZM12 1v2m0 18v2M4.2 4.2l1.4 1.4m12.8 12.8 1.4 1.4M1 12h2m18 0h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4',
+  moon: 'M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z',
+  eye: 'M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Zm10 3a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z',
+  eyeOff: 'M3 3l18 18M10.6 6.1A9.7 9.7 0 0 1 12 6c6 0 10 6 10 6a17 17 0 0 1-3.2 3.9M6.6 6.7C3.7 8.5 2 12 2 12s4 7 10 7c1.6 0 3-.4 4.3-1M9.9 9.9a3 3 0 0 0 4.2 4.2',
+  camera: 'M4 8h3l2-3h6l2 3h3v12H4V8Zm8 9a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z',
+  copy: 'M9 9h11v11H9V9ZM5 15H4V4h11v1',
+  print: 'M7 9V3h10v6M7 17H4v-7h16v7h-3M7 14h10v7H7v-7Z',
+  grid: 'M4 4h7v7H4V4Zm9 0h7v7h-7V4ZM4 13h7v7H4v-7Zm9 0h7v7h-7v-7Z',
+  list: 'M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01',
+  trophy: 'M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4ZM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3',
+  close: 'M6 6l12 12M18 6 6 18',
+  image: 'M4 5h16v14H4V5Zm0 11 5-5 4 4 3-3 4 4M9 9.5h.01',
+  shield: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3Zm-3 9 2 2 4-4',
+  bell: 'M6 9a6 6 0 1 1 12 0c0 6 2 7 2 7H4s2-1 2-7ZM10 20a2 2 0 0 0 4 0',
+  chart: 'M4 20V10m6 10V4m6 16v-7m4 7H2',
+  info: 'M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Zm0-10v5m0-9h.01',
+  alert: 'M12 3 2 21h20L12 3Zm0 7v5m0 3h.01',
+  upload: 'M12 16V4m0 0-4 4m4-4 4 4M4 16v4h16v-4',
+  home: 'M4 11 12 4l8 7v9h-5v-6H9v6H4v-9Z',
+};
+
+export default function Icon({ name, size = 20 }) {
+  return <svg aria-hidden="true" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" focusable="false"><path d={paths[name]} /></svg>;
+}
